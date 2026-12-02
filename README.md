@@ -15,6 +15,10 @@ Site statique (Astro) optimisé SEO local : Givors et 30 km autour.
 | `src/pages/electricien/[slug].astro` | Modèle des pages villes |
 | `CONTENT_GUIDE.md` | Règles de rédaction (à suivre pour tout nouvel article) |
 
+## Travailler sur le site
+
+Avant toute modification, lire `CLAUDE.md` (règles du projet, où ajouter un module, mise en production) et `CONTENT_GUIDE.md` (rédaction). Une nouveauté se fait sur une branche avec une pull request : `main` est la version en ligne.
+
 ## Commandes
 
 ```bash

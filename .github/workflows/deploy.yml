@@ -3,6 +3,8 @@ name: Build et publication
 on:
   push:
     branches: [main]
+  # Sur une pull request : on vérifie seulement que le site se construit, sans rien publier
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -21,6 +23,7 @@ jobs:
       - run: npm run build
       # Le site compilé part sur la branche "deploy" : c'est elle que Hostinger récupère (hPanel > Avancé > Git)
       - name: Publier dist sur la branche deploy
+        if: github.event_name != 'pull_request'
         run: |
           cd dist
           git init -q -b deploy
